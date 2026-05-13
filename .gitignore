@@ -1,0 +1,7 @@
+# Docker volumes for GitLab
+gitlab/data/
+gitlab/logs/
+gitlab/config/
+
+# Environment variables
+.env

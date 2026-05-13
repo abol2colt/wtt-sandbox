@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  gitlab:
+    image: 'gitlab/gitlab-ce:latest'
+    container_name: local-gitlab
+    restart: always
+    ports:
+      - '8080:80'
+    volumes:
+      - './gitlab/config:/etc/gitlab'
+      - './gitlab/logs:/var/log/gitlab'
+      - './gitlab/data:/var/opt/gitlab'
